@@ -1,0 +1,19 @@
+MONSTER-CHESS – Schach mit Monstern
+===================================
+
+Installieren
+1. Monster-Chess in den Ordner "Programme" ziehen.
+2. Doppelklick. Beim ersten Mal meldet macOS, dass es das Programm nicht
+   überprüfen kann, weil es nicht bei Apple registriert ist. Dialog schließen.
+3. Systemeinstellungen > Datenschutz & Sicherheit öffnen, nach unten blättern
+   und bei Monster-Chess auf "Dennoch öffnen" klicken.
+   Danach startet das Spiel immer ganz normal.
+
+Voraussetzung: macOS 12 oder neuer. Dateien mit "AppleSilicon" im Namen
+brauchen einen Mac mit Apple-Chip (M1 oder neuer).
+
+Lizenz: GNU Affero General Public License, Version 3 (siehe LICENSE.txt).
+Das Spiel kommt ohne jede Garantie.
+Quelltext: https://github.com/murlischubert/monster-chess
+Die enthaltene Unity-Laufzeit gehört Unity Technologies und steht unter
+deren eigenen Bedingungen.

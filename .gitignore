@@ -1,0 +1,12 @@
+Library/
+Temp/
+Logs/
+Build/
+obj/
+UserSettings/
+shots/
+.DS_Store
+
+# private Arbeitsnotizen, nicht Teil der Veröffentlichung
+MECHANICS.md
+mechanics.json
